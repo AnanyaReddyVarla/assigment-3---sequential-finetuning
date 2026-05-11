@@ -1,8 +1,6 @@
 # Assignment 3: Sequential Instruction Tuning of a Small LLM
 **Course:** LLM & Agentic Systems — UTSA
-**Author:** Aashlesha Challa
 
----
 
 ## 1. Methodology
 
@@ -18,8 +16,7 @@ Generated 500 examples across 5 task types (100 per type): JSON extraction, sche
 All outputs validated with json.loads(). Invalid responses discarded and regenerated up to 3 times.
 Final dataset: 378 train examples, 100 eval examples.
 
-### UTSA HPC Setup
-- Partition: gpu2v100
+### Setup
 - Stage 1: 2,000 Alpaca examples, 1 epoch, 31 minutes
 - Stage 2: 378 JSON instruct examples, 1 epoch, 3 minutes
 - Training: QLoRA with 4-bit quantization, LoRA rank 16
